@@ -1,0 +1,20 @@
+{
+  "name": "ckanapi",
+  "package": "ckanapi",
+  "version": "1.0.0",
+  "title": "مكتبة ckanapi — مكتبة ckanapi للغة APL للغة APL",
+  "description": "مكتبة ckanapi للغة APL. كلمات عربية للغة APL تلف حزمة ckanapi.",
+  "entry": "ckanapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ckanapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ckanapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ckanapi"
+}
