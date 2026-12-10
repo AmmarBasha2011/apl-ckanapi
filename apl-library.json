@@ -3,7 +3,7 @@
  "package": "ckanapi",
  "version": "1.0.0",
  "title": "مكتبة ckanapi للغة APL",
- "description": "مكتبة ckanapi للغة APL. كلمات عربية للغة APL تلف حزمة ckanapi.",
+ "description": "التعامل مع واجهة CKAN بأسماء عربية: استدعاء الأفعال، وبناء حزم البيانات.",
  "entry": "ckanapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
